@@ -1,0 +1,15 @@
+dataset,metric,raw_records,cleaned_loaded_records,valid_records,incomplete_records,invalid_records,duplicate_records,data_quality_pass_pct,notes
+branches,Record Classification Summary,33,32,31,1,1,0,93.94,Retained=32 (96.97%); Quarantined=1
+customers,Record Classification Summary,1203,1200,1195,5,3,0,99.33,Retained=1200 (99.75%); Quarantined=3
+accounts,Record Classification Summary,1800,1800,1789,11,0,0,99.39,Retained=1800 (100.00%); Quarantined=0
+transactions,Record Classification Summary,28071,27905,27819,86,121,45,99.1,Retained=27905 (99.41%); Quarantined=166
+transactions,Quarantine: Duplicate transaction_id,28071,0,0,0,45,45,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Missing/Invalid account_id,28071,0,0,0,35,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Invalid transaction_date,28071,0,0,0,5,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Missing/Zero transaction_amount,28071,0,0,0,14,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Invalid negative amount,28071,0,0,0,12,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Invalid transaction_type,28071,0,0,0,25,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Invalid transaction_mode,28071,0,0,0,15,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Quarantine: Invalid transaction_status,28071,0,0,0,15,0,0.0,Quarantined in reports/quarantined_records.csv (not silently deleted)
+transactions,Negative Amounts Classified as Refund/Reversal,38,26,26,0,12,0,0.0,Verified refunds normalized to positive Credit; see negative_amount_review.csv
+transactions,Transactions on Inactive/Blocked Accounts (Retained for R06),102,102,102,0,0,0,100.0,Retained intentionally so Detection Engine Rule R06 alerts on them

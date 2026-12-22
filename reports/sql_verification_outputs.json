@@ -1,0 +1,767 @@
+{
+  "Q01_txns_per_account": [
+    {
+      "account_id": "ACC01103",
+      "total_transactions": 37,
+      "total_volume": 506730.1
+    },
+    {
+      "account_id": "ACC01499",
+      "total_transactions": 37,
+      "total_volume": 324056.42
+    },
+    {
+      "account_id": "ACC00468",
+      "total_transactions": 36,
+      "total_volume": 366880.89
+    },
+    {
+      "account_id": "ACC01068",
+      "total_transactions": 35,
+      "total_volume": 467097.72
+    },
+    {
+      "account_id": "ACC00841",
+      "total_transactions": 34,
+      "total_volume": 390890.9
+    },
+    {
+      "account_id": "ACC01436",
+      "total_transactions": 34,
+      "total_volume": 371495.65
+    },
+    {
+      "account_id": "ACC01467",
+      "total_transactions": 34,
+      "total_volume": 490251.74
+    },
+    {
+      "account_id": "ACC01638",
+      "total_transactions": 34,
+      "total_volume": 445867.12
+    },
+    {
+      "account_id": "ACC00721",
+      "total_transactions": 33,
+      "total_volume": 489183.1
+    },
+    {
+      "account_id": "ACC01586",
+      "total_transactions": 33,
+      "total_volume": 575355.97
+    }
+  ],
+  "Q02_top10_accounts": [
+    {
+      "account_id": "ACC01103",
+      "customer_name": "Aadhya Banerjee",
+      "account_type": "Savings",
+      "txn_count": 37
+    },
+    {
+      "account_id": "ACC01499",
+      "customer_name": "Ishita Kapoor",
+      "account_type": "Savings",
+      "txn_count": 37
+    },
+    {
+      "account_id": "ACC00468",
+      "customer_name": "Ashwin Patel",
+      "account_type": "Savings",
+      "txn_count": 36
+    },
+    {
+      "account_id": "ACC01068",
+      "customer_name": "Neha Thakur",
+      "account_type": "Savings",
+      "txn_count": 35
+    },
+    {
+      "account_id": "ACC00841",
+      "customer_name": "Krishna Shah",
+      "account_type": "Current",
+      "txn_count": 34
+    },
+    {
+      "account_id": "ACC01436",
+      "customer_name": "Ishaan Reddy",
+      "account_type": "Savings",
+      "txn_count": 34
+    },
+    {
+      "account_id": "ACC01467",
+      "customer_name": "Saanvi Hegde",
+      "account_type": "Current",
+      "txn_count": 34
+    },
+    {
+      "account_id": "ACC01638",
+      "customer_name": "Karthik Desai",
+      "account_type": "Savings",
+      "txn_count": 34
+    },
+    {
+      "account_id": "ACC00721",
+      "customer_name": "Devika Banerjee",
+      "account_type": "Savings",
+      "txn_count": 33
+    },
+    {
+      "account_id": "ACC01586",
+      "customer_name": "Varun Kumar",
+      "account_type": "Savings",
+      "txn_count": 33
+    }
+  ],
+  "Q03_debit_per_customer": [
+    {
+      "customer_id": "CUST0545",
+      "customer_name": "Vivaan Kulkarni",
+      "total_debit": 2072905.64
+    },
+    {
+      "customer_id": "CUST1122",
+      "customer_name": "Krishna Malhotra",
+      "total_debit": 1969906.64
+    },
+    {
+      "customer_id": "CUST0368",
+      "customer_name": "Ashwin Mukherjee",
+      "total_debit": 1871639.48
+    },
+    {
+      "customer_id": "CUST1082",
+      "customer_name": "Sonia Mukherjee",
+      "total_debit": 1797477.12
+    },
+    {
+      "customer_id": "CUST0747",
+      "customer_name": "Geeta Srivastava",
+      "total_debit": 1770000.13
+    },
+    {
+      "customer_id": "CUST0158",
+      "customer_name": "Raghav Hegde",
+      "total_debit": 1640250.25
+    },
+    {
+      "customer_id": "CUST1055",
+      "customer_name": "Priya Naidu",
+      "total_debit": 1596468.21
+    },
+    {
+      "customer_id": "CUST0456",
+      "customer_name": "Manish Malhotra",
+      "total_debit": 1572871.59
+    },
+    {
+      "customer_id": "CUST0726",
+      "customer_name": "Ramesh Iyer",
+      "total_debit": 1552048.37
+    },
+    {
+      "customer_id": "CUST0907",
+      "customer_name": "Sunita Verma",
+      "total_debit": 1462397.61
+    }
+  ],
+  "Q04_credit_per_customer": [
+    {
+      "customer_id": "CUST0556",
+      "customer_name": "Sai Kapoor",
+      "total_credit": 1765828.11
+    },
+    {
+      "customer_id": "CUST0122",
+      "customer_name": "Tanvi Khanna",
+      "total_credit": 1480468.67
+    },
+    {
+      "customer_id": "CUST0220",
+      "customer_name": "Sunita Chatterjee",
+      "total_credit": 1142377.98
+    },
+    {
+      "customer_id": "CUST0984",
+      "customer_name": "Reyansh Patel",
+      "total_credit": 816536.12
+    },
+    {
+      "customer_id": "CUST0191",
+      "customer_name": "Sai Jain",
+      "total_credit": 639821.59
+    },
+    {
+      "customer_id": "CUST0643",
+      "customer_name": "Siddharth Kulkarni",
+      "total_credit": 566223.92
+    },
+    {
+      "customer_id": "CUST0552",
+      "customer_name": "Pooja Banerjee",
+      "total_credit": 559510.45
+    },
+    {
+      "customer_id": "CUST0922",
+      "customer_name": "Vihaan Singh",
+      "total_credit": 549782.19
+    },
+    {
+      "customer_id": "CUST0251",
+      "customer_name": "Rekha Pandey",
+      "total_credit": 538487.41
+    },
+    {
+      "customer_id": "CUST0076",
+      "customer_name": "Amit Shah",
+      "total_credit": 511177.72
+    }
+  ],
+  "Q05_activity_by_mode": [
+    {
+      "transaction_mode": "UPI",
+      "txn_count": 11481,
+      "total_amount": 47953410.3,
+      "avg_amount": 4176.76
+    },
+    {
+      "transaction_mode": "Card",
+      "txn_count": 6397,
+      "total_amount": 55122870.0,
+      "avg_amount": 8616.99
+    },
+    {
+      "transaction_mode": "NEFT",
+      "txn_count": 3851,
+      "total_amount": 186540923.73,
+      "avg_amount": 48439.61
+    },
+    {
+      "transaction_mode": "IMPS",
+      "txn_count": 3531,
+      "total_amount": 103902984.92,
+      "avg_amount": 29425.94
+    },
+    {
+      "transaction_mode": "ATM",
+      "txn_count": 2645,
+      "total_amount": 23096379.23,
+      "avg_amount": 8732.09
+    }
+  ],
+  "Q06_branch_activity": [
+    {
+      "branch_name": "Surat Station Road Branch",
+      "txn_count": 1106,
+      "total_amount": 17500088.58
+    },
+    {
+      "branch_name": "Vadodara Park Street Branch",
+      "txn_count": 1054,
+      "total_amount": 15409805.99
+    },
+    {
+      "branch_name": "Nagpur MG Road Branch",
+      "txn_count": 1051,
+      "total_amount": 14932761.66
+    },
+    {
+      "branch_name": "Kochi Ring Road Branch",
+      "txn_count": 1042,
+      "total_amount": 13205509.66
+    },
+    {
+      "branch_name": "Gurugram Central Avenue Branch",
+      "txn_count": 1017,
+      "total_amount": 13215690.53
+    },
+    {
+      "branch_name": "Chennai Tech Park Branch",
+      "txn_count": 1013,
+      "total_amount": 18888841.62
+    },
+    {
+      "branch_name": "Thiruvananthapuram Civil Lines Branch",
+      "txn_count": 1010,
+      "total_amount": 14246259.65
+    },
+    {
+      "branch_name": "Guwahati Fort Branch",
+      "txn_count": 1000,
+      "total_amount": 15913285.9
+    },
+    {
+      "branch_name": "Varanasi Fort Branch",
+      "txn_count": 983,
+      "total_amount": 15989402.41
+    },
+    {
+      "branch_name": "Delhi Fort Branch",
+      "txn_count": 961,
+      "total_amount": 14222331.16
+    }
+  ],
+  "Q07_failed_by_account": [
+    {
+      "account_id": "ACC01462",
+      "failed_count": 6,
+      "failed_amount": 42219.08
+    },
+    {
+      "account_id": "ACC01116",
+      "failed_count": 6,
+      "failed_amount": 62211.16
+    },
+    {
+      "account_id": "ACC00986",
+      "failed_count": 6,
+      "failed_amount": 237543.75
+    },
+    {
+      "account_id": "ACC00544",
+      "failed_count": 6,
+      "failed_amount": 12110.19
+    },
+    {
+      "account_id": "ACC01689",
+      "failed_count": 5,
+      "failed_amount": 130778.95
+    },
+    {
+      "account_id": "ACC01637",
+      "failed_count": 5,
+      "failed_amount": 2651.68
+    },
+    {
+      "account_id": "ACC01632",
+      "failed_count": 5,
+      "failed_amount": 114257.06
+    },
+    {
+      "account_id": "ACC01576",
+      "failed_count": 5,
+      "failed_amount": 102933.15
+    },
+    {
+      "account_id": "ACC01561",
+      "failed_count": 5,
+      "failed_amount": 93937.4
+    },
+    {
+      "account_id": "ACC01552",
+      "failed_count": 5,
+      "failed_amount": 35994.43
+    }
+  ],
+  "Q08_high_daily_debit": [
+    {
+      "account_id": "ACC00129",
+      "transaction_date": "2026-06-13",
+      "daily_debit": 1849559.54
+    },
+    {
+      "account_id": "ACC00134",
+      "transaction_date": "2026-08-15",
+      "daily_debit": 1847112.41
+    },
+    {
+      "account_id": "ACC00175",
+      "transaction_date": "2026-02-08",
+      "daily_debit": 1795668.71
+    },
+    {
+      "account_id": "ACC00072",
+      "transaction_date": "2026-06-05",
+      "daily_debit": 1770000.13
+    },
+    {
+      "account_id": "ACC00101",
+      "transaction_date": "2026-05-23",
+      "daily_debit": 1640250.25
+    },
+    {
+      "account_id": "ACC00088",
+      "transaction_date": "2026-08-30",
+      "daily_debit": 1596468.21
+    },
+    {
+      "account_id": "ACC00140",
+      "transaction_date": "2026-06-14",
+      "daily_debit": 1572871.59
+    },
+    {
+      "account_id": "ACC00118",
+      "transaction_date": "2026-04-04",
+      "daily_debit": 1508505.32
+    },
+    {
+      "account_id": "ACC00113",
+      "transaction_date": "2026-03-13",
+      "daily_debit": 1304186.05
+    },
+    {
+      "account_id": "ACC00095",
+      "transaction_date": "2026-03-31",
+      "daily_debit": 1242045.19
+    }
+  ],
+  "Q09_zero_txn_accounts": [
+    {
+      "zero_txn_account_count": 213
+    }
+  ],
+  "Q10_daily_trends_recent": [
+    {
+      "transaction_date": "2026-11-30",
+      "txn_count": 62,
+      "total_amount": 898675.85
+    },
+    {
+      "transaction_date": "2026-11-29",
+      "txn_count": 63,
+      "total_amount": 968805.68
+    },
+    {
+      "transaction_date": "2026-11-28",
+      "txn_count": 79,
+      "total_amount": 1238283.61
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "txn_count": 65,
+      "total_amount": 1102875.5
+    },
+    {
+      "transaction_date": "2026-11-26",
+      "txn_count": 61,
+      "total_amount": 893739.55
+    },
+    {
+      "transaction_date": "2026-11-25",
+      "txn_count": 72,
+      "total_amount": 899015.0
+    },
+    {
+      "transaction_date": "2026-11-24",
+      "txn_count": 77,
+      "total_amount": 974017.88
+    },
+    {
+      "transaction_date": "2026-11-23",
+      "txn_count": 76,
+      "total_amount": 1099807.88
+    },
+    {
+      "transaction_date": "2026-11-22",
+      "txn_count": 71,
+      "total_amount": 892989.98
+    },
+    {
+      "transaction_date": "2026-11-21",
+      "txn_count": 70,
+      "total_amount": 751762.0
+    }
+  ],
+  "Q11_monthly_trends": [
+    {
+      "year_month": "2025-12",
+      "txn_count": 2407,
+      "debit_total": 20460701.62,
+      "credit_total": 13324755.05
+    },
+    {
+      "year_month": "2026-01",
+      "txn_count": 2414,
+      "debit_total": 19693878.48,
+      "credit_total": 14379870.72
+    },
+    {
+      "year_month": "2026-02",
+      "txn_count": 2122,
+      "debit_total": 18556352.11,
+      "credit_total": 13765111.13
+    },
+    {
+      "year_month": "2026-03",
+      "txn_count": 2373,
+      "debit_total": 23644256.23,
+      "credit_total": 13307891.74
+    },
+    {
+      "year_month": "2026-04",
+      "txn_count": 2300,
+      "debit_total": 21941834.86,
+      "credit_total": 13859607.05
+    },
+    {
+      "year_month": "2026-05",
+      "txn_count": 2389,
+      "debit_total": 22288346.99,
+      "credit_total": 12622599.01
+    },
+    {
+      "year_month": "2026-06",
+      "txn_count": 2315,
+      "debit_total": 24290616.37,
+      "credit_total": 14752207.1
+    },
+    {
+      "year_month": "2026-07",
+      "txn_count": 2350,
+      "debit_total": 20839004.46,
+      "credit_total": 12502932.18
+    },
+    {
+      "year_month": "2026-08",
+      "txn_count": 2402,
+      "debit_total": 26851272.67,
+      "credit_total": 12702332.16
+    },
+    {
+      "year_month": "2026-09",
+      "txn_count": 2215,
+      "debit_total": 18657584.14,
+      "credit_total": 12481894.5
+    },
+    {
+      "year_month": "2026-10",
+      "txn_count": 2406,
+      "debit_total": 20781066.62,
+      "credit_total": 12432298.52
+    },
+    {
+      "year_month": "2026-11",
+      "txn_count": 2212,
+      "debit_total": 20168789.07,
+      "credit_total": 12311365.4
+    }
+  ],
+  "Q12_top_customers": [
+    {
+      "customer_id": "CUST0700",
+      "customer_name": "Lakshmi Khanna",
+      "txn_count": 91,
+      "total_volume": 836073.49
+    },
+    {
+      "customer_id": "CUST0039",
+      "customer_name": "Nikhil Bhat",
+      "txn_count": 84,
+      "total_volume": 1003170.31
+    },
+    {
+      "customer_id": "CUST0757",
+      "customer_name": "Ishaan Mittal",
+      "txn_count": 82,
+      "total_volume": 792276.43
+    },
+    {
+      "customer_id": "CUST0852",
+      "customer_name": "Karthik Desai",
+      "txn_count": 82,
+      "total_volume": 1454685.59
+    },
+    {
+      "customer_id": "CUST0242",
+      "customer_name": "Saanvi Pillai",
+      "txn_count": 81,
+      "total_volume": 857280.72
+    },
+    {
+      "customer_id": "CUST1052",
+      "customer_name": "Sunita Saxena",
+      "txn_count": 75,
+      "total_volume": 950812.23
+    },
+    {
+      "customer_id": "CUST1065",
+      "customer_name": "Saanvi Kapoor",
+      "txn_count": 74,
+      "total_volume": 747358.4
+    },
+    {
+      "customer_id": "CUST0503",
+      "customer_name": "Ishaan Iyer",
+      "txn_count": 72,
+      "total_volume": 1000310.85
+    },
+    {
+      "customer_id": "CUST0345",
+      "customer_name": "Karthik Sethi",
+      "txn_count": 71,
+      "total_volume": 947091.87
+    },
+    {
+      "customer_id": "CUST0529",
+      "customer_name": "Vikram Rajan",
+      "txn_count": 71,
+      "total_volume": 738046.2
+    }
+  ],
+  "Q13_multi_location_accounts": [
+    {
+      "account_id": "ACC00454",
+      "distinct_cities": 8,
+      "total_txns": 26
+    },
+    {
+      "account_id": "ACC00354",
+      "distinct_cities": 8,
+      "total_txns": 25
+    },
+    {
+      "account_id": "ACC00802",
+      "distinct_cities": 8,
+      "total_txns": 24
+    },
+    {
+      "account_id": "ACC01016",
+      "distinct_cities": 8,
+      "total_txns": 23
+    },
+    {
+      "account_id": "ACC01496",
+      "distinct_cities": 7,
+      "total_txns": 30
+    },
+    {
+      "account_id": "ACC00827",
+      "distinct_cities": 7,
+      "total_txns": 26
+    },
+    {
+      "account_id": "ACC00552",
+      "distinct_cities": 7,
+      "total_txns": 25
+    },
+    {
+      "account_id": "ACC00621",
+      "distinct_cities": 7,
+      "total_txns": 25
+    },
+    {
+      "account_id": "ACC01437",
+      "distinct_cities": 7,
+      "total_txns": 23
+    },
+    {
+      "account_id": "ACC00606",
+      "distinct_cities": 7,
+      "total_txns": 21
+    }
+  ],
+  "Q14_repeated_failed": [
+    {
+      "account_id": "ACC01462",
+      "failed_count": 6
+    },
+    {
+      "account_id": "ACC01116",
+      "failed_count": 6
+    },
+    {
+      "account_id": "ACC00986",
+      "failed_count": 6
+    },
+    {
+      "account_id": "ACC00544",
+      "failed_count": 6
+    },
+    {
+      "account_id": "ACC01689",
+      "failed_count": 5
+    },
+    {
+      "account_id": "ACC01637",
+      "failed_count": 5
+    },
+    {
+      "account_id": "ACC01632",
+      "failed_count": 5
+    },
+    {
+      "account_id": "ACC01576",
+      "failed_count": 5
+    },
+    {
+      "account_id": "ACC01561",
+      "failed_count": 5
+    },
+    {
+      "account_id": "ACC01552",
+      "failed_count": 5
+    }
+  ],
+  "Q15_mom_growth_accounts": [
+    {
+      "account_id": "ACC01301",
+      "ym": "2026-01",
+      "cnt": 8,
+      "prev_cnt": 1,
+      "mom_increase": 7
+    },
+    {
+      "account_id": "ACC01502",
+      "ym": "2026-10",
+      "cnt": 8,
+      "prev_cnt": 1,
+      "mom_increase": 7
+    },
+    {
+      "account_id": "ACC01792",
+      "ym": "2026-10",
+      "cnt": 8,
+      "prev_cnt": 1,
+      "mom_increase": 7
+    },
+    {
+      "account_id": "ACC00335",
+      "ym": "2026-07",
+      "cnt": 7,
+      "prev_cnt": 1,
+      "mom_increase": 6
+    },
+    {
+      "account_id": "ACC00391",
+      "ym": "2026-03",
+      "cnt": 7,
+      "prev_cnt": 1,
+      "mom_increase": 6
+    },
+    {
+      "account_id": "ACC00465",
+      "ym": "2026-11",
+      "cnt": 7,
+      "prev_cnt": 1,
+      "mom_increase": 6
+    },
+    {
+      "account_id": "ACC00914",
+      "ym": "2026-10",
+      "cnt": 7,
+      "prev_cnt": 1,
+      "mom_increase": 6
+    },
+    {
+      "account_id": "ACC01068",
+      "ym": "2026-05",
+      "cnt": 8,
+      "prev_cnt": 2,
+      "mom_increase": 6
+    },
+    {
+      "account_id": "ACC01126",
+      "ym": "2026-03",
+      "cnt": 7,
+      "prev_cnt": 1,
+      "mom_increase": 6
+    },
+    {
+      "account_id": "ACC01126",
+      "ym": "2026-07",
+      "cnt": 7,
+      "prev_cnt": 1,
+      "mom_increase": 6
+    }
+  ]
+}

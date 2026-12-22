@@ -1,0 +1,69 @@
+2026-12-22 13:38:19 | INFO     | run_pipeline | Starting end-to-end Banking Transaction Intelligence pipeline...
+2026-12-22 13:38:19 | INFO     | generate_datasets | Starting synthetic banking dataset generation (seed=42)...
+2026-12-22 13:38:19 | INFO     | generate_datasets | Generated branches dataset: 33 rows
+2026-12-22 13:38:19 | INFO     | generate_datasets | Generated customers dataset: 1203 rows
+2026-12-22 13:38:19 | INFO     | generate_datasets | Generated accounts dataset: 1800 rows
+2026-12-22 13:38:21 | INFO     | generate_datasets | Generated transactions dataset: 28071 rows (reserved 32 zero-txn accounts)
+2026-12-22 13:38:21 | INFO     | generate_datasets | Saved all 4 raw CSV datasets into C:\Users\sasid\.gemini\antigravity\scratch\Banking_Transaction_Intelligence\data
+2026-12-22 13:38:21 | INFO     | data_exploration | Loaded raw branches: shape=(33, 5)
+2026-12-22 13:38:21 | INFO     | data_exploration | Loaded raw customers: shape=(1203, 7)
+2026-12-22 13:38:21 | INFO     | data_exploration | Loaded raw accounts: shape=(1800, 7)
+2026-12-22 13:38:21 | INFO     | data_exploration | Loaded raw transactions: shape=(28071, 10)
+2026-12-22 13:38:22 | INFO     | data_cleaning | === Starting Mission 01 Data Cleaning & Validation Pipeline ===
+2026-12-22 13:38:22 | INFO     | data_cleaning | Branches cleaned: raw=33, cleaned=32, quarantined=1
+2026-12-22 13:38:22 | INFO     | data_cleaning | Customers cleaned: raw=1203, cleaned=1200, quarantined=3, incomplete=5
+2026-12-22 13:38:22 | INFO     | data_cleaning | Accounts cleaned: raw=1800, cleaned=1800, quarantined=0, incomplete=11
+2026-12-22 13:38:34 | INFO     | data_cleaning | Transactions cleaned: raw=28071, cleaned=27905, valid=27819, incomplete=86, quarantined=166, refunds=26
+2026-12-22 13:38:35 | INFO     | data_cleaning | === Mission 01 Cleaning Pipeline Complete ===
+2026-12-22 13:38:35 | WARNING  | etl_pipeline | MySQL load unavailable: SQLAlchemy/PyMySQL not installed. Run: pip install -r requirements.txt
+2026-12-22 13:38:36 | INFO     | etl_pipeline | Loaded SQLite verification mirror at C:\Users\sasid\.gemini\antigravity\scratch\Banking_Transaction_Intelligence\reports\banking_verification.sqlite (0 FK violations)
+2026-12-22 13:38:36 | INFO     | suspicious_detection | === Starting Mission 04 Suspicious Activity Detection Engine ===
+2026-12-22 13:38:36 | INFO     | suspicious_detection | R01 High-Value alerts: 129
+2026-12-22 13:38:37 | INFO     | suspicious_detection | R02 Rapid Transaction alerts: 263
+2026-12-22 13:38:37 | INFO     | suspicious_detection | R03 High Daily Frequency alerts: 308
+2026-12-22 13:38:37 | INFO     | suspicious_detection | R04 Distant Location alerts: 56
+2026-12-22 13:38:40 | INFO     | suspicious_detection | R05 Repeated Failed Then Success alerts: 28
+2026-12-22 13:38:41 | INFO     | suspicious_detection | R06 Inactive/Blocked Account alerts: 102
+2026-12-22 13:38:41 | INFO     | suspicious_detection | R07 Unusual Debit Activity alerts: 2116
+2026-12-22 13:38:42 | INFO     | suspicious_detection | Detection complete: 3002 rule alerts across 2877 unique transactions
+2026-12-22 13:38:42 | INFO     | generate_reports | === Generating Investigation Reports & Power BI Data Exports ===
+2026-12-22 13:38:43 | INFO     | generate_reports | Exported transaction investigation report: 27905 rows
+2026-12-22 13:38:44 | INFO     | generate_reports | Exported Power BI star-schema datasets into C:\Users\sasid\.gemini\antigravity\scratch\Banking_Transaction_Intelligence\dashboard\dashboard_data
+2026-12-22 13:38:46 | INFO     | generate_reports | Saved verified SQL investigation outputs to C:\Users\sasid\.gemini\antigravity\scratch\Banking_Transaction_Intelligence\reports\sql_verification_outputs.json
+2026-12-22 13:38:46 | INFO     | run_pipeline | Full pipeline completed in 26.93 seconds (DB backend: SQLite_Verification)
+2026-12-22 13:39:38 | INFO     | suspicious_detection | === Starting Mission 04 Suspicious Activity Detection Engine ===
+2026-12-22 13:39:38 | INFO     | suspicious_detection | R01 High-Value alerts: 129
+2026-12-22 13:39:38 | INFO     | suspicious_detection | R02 Rapid Transaction alerts: 263
+2026-12-22 13:39:38 | INFO     | suspicious_detection | R03 High Daily Frequency alerts: 308
+2026-12-22 13:39:38 | INFO     | suspicious_detection | R04 Distant Location alerts: 56
+2026-12-22 13:39:40 | INFO     | suspicious_detection | R05 Repeated Failed Then Success alerts: 28
+2026-12-22 13:39:40 | INFO     | suspicious_detection | R06 Inactive/Blocked Account alerts: 102
+2026-12-22 13:39:40 | INFO     | suspicious_detection | R07 Unusual Debit Activity alerts: 1000
+2026-12-22 13:39:41 | INFO     | suspicious_detection | Detection complete: 1886 rule alerts across 1770 unique transactions
+2026-12-22 13:39:42 | INFO     | generate_reports | === Generating Investigation Reports & Power BI Data Exports ===
+2026-12-22 13:39:43 | INFO     | generate_reports | Exported transaction investigation report: 27905 rows
+2026-12-22 13:39:43 | INFO     | generate_reports | Exported Power BI star-schema datasets into C:\Users\sasid\.gemini\antigravity\scratch\Banking_Transaction_Intelligence\dashboard\dashboard_data
+2026-12-22 13:39:44 | INFO     | generate_reports | Saved verified SQL investigation outputs to C:\Users\sasid\.gemini\antigravity\scratch\Banking_Transaction_Intelligence\reports\sql_verification_outputs.json
+2026-12-22 14:22:49 | INFO     | suspicious_detection | === Starting Mission 04 Suspicious Activity Detection Engine ===
+2026-12-22 14:22:49 | INFO     | suspicious_detection | R01 High-Value alerts: 129
+2026-12-22 14:22:49 | INFO     | suspicious_detection | R02 Rapid Transaction alerts: 263
+2026-12-22 14:22:49 | INFO     | suspicious_detection | R03 High Daily Frequency alerts: 308
+2026-12-22 14:22:49 | INFO     | suspicious_detection | R04 Distant Location alerts: 56
+2026-12-22 14:22:51 | INFO     | suspicious_detection | R05 Repeated Failed Then Success alerts: 28
+2026-12-22 14:22:51 | INFO     | suspicious_detection | R06 Inactive/Blocked Account alerts: 102
+2026-12-22 14:22:51 | INFO     | suspicious_detection | R07 Unusual Debit Activity alerts: 1000
+2026-12-22 14:22:51 | INFO     | suspicious_detection | Detection complete: 1886 rule alerts across 1770 unique transactions
+2026-12-22 14:23:11 | INFO     | data_cleaning | === Starting Mission 01 Data Cleaning & Validation Pipeline ===
+2026-12-22 14:23:11 | INFO     | data_cleaning | Branches cleaned: raw=33, cleaned=32, quarantined=1
+2026-12-22 14:23:11 | INFO     | data_cleaning | Customers cleaned: raw=1203, cleaned=1200, quarantined=3, incomplete=5
+2026-12-22 14:23:11 | INFO     | data_cleaning | Accounts cleaned: raw=1800, cleaned=1800, quarantined=0, incomplete=11
+2026-12-22 14:23:16 | INFO     | data_cleaning | Transactions cleaned: raw=28071, cleaned=27905, valid=27819, incomplete=86, quarantined=166, refunds=26
+2026-12-22 14:23:16 | INFO     | data_cleaning | === Mission 01 Cleaning Pipeline Complete ===
+2026-12-22 14:23:20 | INFO     | generate_reports | === Generating Investigation Reports & Power BI Data Exports ===
+2026-12-22 14:23:20 | INFO     | generate_reports | Exported transaction investigation report: 27905 rows
+2026-12-22 14:23:21 | INFO     | generate_reports | Exported Power BI star-schema datasets into C:\Users\yekka\.gemini\antigravity\brain\e1151144-5902-4678-91d6-aa06932f091c\scratch\day02_check\Banking_Transaction_Intelligence\dashboard\dashboard_data
+2026-12-22 14:23:21 | INFO     | generate_reports | Saved verified SQL investigation outputs to C:\Users\yekka\.gemini\antigravity\brain\e1151144-5902-4678-91d6-aa06932f091c\scratch\day02_check\Banking_Transaction_Intelligence\reports\sql_verification_outputs.json
+2026-12-22 14:57:05 | INFO     | generate_reports | === Generating Investigation Reports & Power BI Data Exports ===
+2026-12-22 14:57:06 | INFO     | generate_reports | Exported transaction investigation report: 27905 rows
+2026-12-22 14:57:06 | INFO     | generate_reports | Exported Power BI star-schema datasets into C:\Users\yekka\.gemini\antigravity\brain\e1151144-5902-4678-91d6-aa06932f091c\scratch\day02_check\Banking_Transaction_Intelligence\dashboard\dashboard_data
+2026-12-22 14:57:07 | INFO     | generate_reports | Saved verified SQL investigation outputs to C:\Users\yekka\.gemini\antigravity\brain\e1151144-5902-4678-91d6-aa06932f091c\scratch\day02_check\Banking_Transaction_Intelligence\reports\sql_verification_outputs.json

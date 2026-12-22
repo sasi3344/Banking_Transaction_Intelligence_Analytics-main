@@ -1,0 +1,196 @@
+-- =============================================================================
+-- Banking Transaction Intelligence System
+-- File: dashboard/powerbi_measures.dax
+-- Purpose: Complete DAX Measure Library for Power BI Desktop
+-- Table names match CSV exports in dashboard/dashboard_data/
+--   - fact_transactions
+--   - fact_suspicious_alerts
+--   - dim_date
+--   - dim_branches
+--   - dim_accounts
+--   - dim_customers
+-- =============================================================================
+
+-- -----------------------------------------------------------------------------
+-- 1. CORE KPI MEASURES (Executive KPI Cards)
+-- -----------------------------------------------------------------------------
+
+Total Transaction Count =
+COUNTROWS ( fact_transactions )
+
+Total Transaction Volume =
+SUM ( fact_transactions[transaction_amount] )
+
+Total Debit Amount =
+CALCULATE (
+    SUM ( fact_transactions[transaction_amount] ),
+    fact_transactions[transaction_type] = "Debit"
+)
+
+Total Credit Amount =
+CALCULATE (
+    SUM ( fact_transactions[transaction_amount] ),
+    fact_transactions[transaction_type] = "Credit"
+)
+
+Net Cash Flow =
+[Total Credit Amount] - [Total Debit Amount]
+
+Failed Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[transaction_status] = "Failed"
+)
+
+Pending Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[transaction_status] = "Pending"
+)
+
+Success Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[transaction_status] = "Success"
+)
+
+Failed Transaction Rate % =
+DIVIDE ( [Failed Transaction Count], [Total Transaction Count], 0 )
+
+-- -----------------------------------------------------------------------------
+-- 2. SUSPICIOUS ACTIVITY & RISK KPI MEASURES
+-- -----------------------------------------------------------------------------
+
+Suspicious Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[is_suspicious] = TRUE ()
+)
+
+Suspicious Transaction Rate % =
+DIVIDE ( [Suspicious Transaction Count], [Total Transaction Count], 0 )
+
+High-Risk Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[risk_category] = "High Risk"
+)
+
+Medium-Risk Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[risk_category] = "Medium Risk"
+)
+
+Low-Risk Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[risk_category] = "Low Risk"
+)
+
+Total Rule Alerts =
+COUNTROWS ( fact_suspicious_alerts )
+
+Unique Flagged Accounts =
+DISTINCTCOUNT ( fact_suspicious_alerts[account_id] )
+
+Suspicious Exposure Amount =
+CALCULATE (
+    SUM ( fact_transactions[transaction_amount] ),
+    fact_transactions[is_suspicious] = TRUE ()
+)
+
+High-Risk Exposure Amount =
+CALCULATE (
+    SUM ( fact_transactions[transaction_amount] ),
+    fact_transactions[risk_category] = "High Risk"
+)
+
+Multi-Rule Flagged Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[rules_triggered_count] >= 2
+)
+
+-- -----------------------------------------------------------------------------
+-- 3. AVERAGE & TIME-INTELLIGENCE MEASURES
+-- -----------------------------------------------------------------------------
+
+Average Transaction Amount =
+AVERAGE ( fact_transactions[transaction_amount] )
+
+Average Debit Amount =
+CALCULATE (
+    AVERAGE ( fact_transactions[transaction_amount] ),
+    fact_transactions[transaction_type] = "Debit"
+)
+
+Refund Reversal Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions ),
+    fact_transactions[is_refund_reversal] = TRUE ()
+)
+
+Previous Month Transaction Count =
+CALCULATE (
+    [Total Transaction Count],
+    PREVIOUSMONTH ( dim_date[date] )
+)
+
+MoM Transaction Growth % =
+DIVIDE (
+    [Total Transaction Count] - [Previous Month Transaction Count],
+    [Previous Month Transaction Count],
+    0
+)
+
+Previous Month Debit Amount =
+CALCULATE (
+    [Total Debit Amount],
+    PREVIOUSMONTH ( dim_date[date] )
+)
+
+MoM Debit Growth % =
+DIVIDE (
+    [Total Debit Amount] - [Previous Month Debit Amount],
+    [Previous Month Debit Amount],
+    0
+)
+
+Rolling 7-Day Transaction Count =
+CALCULATE (
+    [Total Transaction Count],
+    DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -7, DAY )
+)
+
+-- -----------------------------------------------------------------------------
+-- 4. ACCOUNT & BRANCH ANALYTICS MEASURES
+-- -----------------------------------------------------------------------------
+
+Active Account Count =
+DISTINCTCOUNT ( fact_transactions[account_id] )
+
+Inactive or Blocked Txn Count =
+CALCULATE (
+    COUNTROWS ( fact_suspicious_alerts ),
+    fact_suspicious_alerts[detection_rule] = "R06"
+)
+
+Rule Alert Share % =
+DIVIDE (
+    [Total Rule Alerts],
+    CALCULATE ( [Total Rule Alerts], ALL ( fact_suspicious_alerts[detection_rule] ) ),
+    0
+)
+
+Risk Category Share % =
+DIVIDE (
+    [Suspicious Transaction Count],
+    CALCULATE ( [Suspicious Transaction Count], ALL ( fact_transactions[risk_category] ) ),
+    0
+)
+
+-- Formatting Suggestions in Power BI:
+--   Counts: #,0
+--   Currency (INR): "₹"#,0.00 (or ₹#,0)
+--   Percentages: 0.00%

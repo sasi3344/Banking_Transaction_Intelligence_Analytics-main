@@ -1,0 +1,5 @@
+run_timestamp,dataset,input_rows,valid_rows,incomplete_rows,quarantined_rows,exported_rows,reconciliation_check
+2026-12-22 14:23:16,branches,33,31,1,1,32,PASS
+2026-12-22 14:23:16,customers,1203,1195,5,3,1200,PASS
+2026-12-22 14:23:16,accounts,1800,1789,11,0,1800,PASS
+2026-12-22 14:23:16,transactions,28071,27819,86,166,27905,PASS

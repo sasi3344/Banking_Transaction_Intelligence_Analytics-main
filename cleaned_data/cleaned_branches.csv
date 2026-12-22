@@ -1,0 +1,33 @@
+branch_id,branch_name,city,state,branch_manager,data_quality_status
+BR001,Mumbai Main Branch,Mumbai,Maharashtra,Varun Gupta,Valid
+BR002,Delhi Fort Branch,Delhi,Delhi,Vivaan Mittal,Valid
+BR003,Bengaluru MG Road Branch,Bengaluru,Karnataka,Amit Pillai,Valid
+BR004,Hyderabad Civil Lines Branch,Hyderabad,Telangana,Vikram Singh,Valid
+BR005,Chennai Tech Park Branch,Chennai,Tamil Nadu,Sandeep Rao,Valid
+BR006,Kolkata Central Avenue Branch,Kolkata,West Bengal,Kunal Mittal,Valid
+BR007,Pune Commercial Hub Branch,Pune,Maharashtra,Devika Naidu,Valid
+BR008,Ahmedabad Park Street Branch,Ahmedabad,Gujarat,Sai Gowda,Valid
+BR009,Jaipur Ring Road Branch,Jaipur,Rajasthan,Kavya Patel,Valid
+BR010,Surat Station Road Branch,Surat,Gujarat,Vivaan Iyer,Valid
+BR011,Lucknow Main Branch,Lucknow,Uttar Pradesh,Pranav Menon,Valid
+BR012,Kanpur Fort Branch,Kanpur,Uttar Pradesh,Meera Hegde,Valid
+BR013,Nagpur MG Road Branch,Nagpur,Maharashtra,Vivaan Chowdhury,Valid
+BR014,Indore Civil Lines Branch,Indore,Madhya Pradesh,Siddharth Saxena,Valid
+BR015,Bhopal Tech Park Branch,Bhopal,Madhya Pradesh,Manish Chauhan,Valid
+BR016,Visakhapatnam Central Avenue Branch,Visakhapatnam,Andhra Pradesh,Divya Agarwal,Valid
+BR017,Patna Commercial Hub Branch,Patna,Bihar,Vikram Shah,Valid
+BR018,Vadodara Park Street Branch,Vadodara,Gujarat,Swati Shetty,Valid
+BR019,Kochi Ring Road Branch,Kochi,Kerala,Ramesh Sharma,Valid
+BR020,Coimbatore Station Road Branch,Coimbatore,Tamil Nadu,Ashwin Mehta,Valid
+BR021,Chandigarh Main Branch,Chandigarh,Chandigarh,Tanvi Jain,Valid
+BR022,Guwahati Fort Branch,Guwahati,Assam,Unassigned,Incomplete
+BR023,Bhubaneswar MG Road Branch,Bhubaneswar,Odisha,Diya Shetty,Valid
+BR024,Thiruvananthapuram Civil Lines Branch,Thiruvananthapuram,Kerala,Ishaan Kulkarni,Valid
+BR025,Noida Tech Park Branch,Noida,Uttar Pradesh,Ashwin Bose,Valid
+BR026,Gurugram Central Avenue Branch,Gurugram,Haryana,Reyansh Iyer,Valid
+BR027,Mysuru Commercial Hub Branch,Mysuru,Karnataka,Pari Rao,Valid
+BR028,Madurai Park Street Branch,Madurai,Tamil Nadu,Aadhya Ghosh,Valid
+BR029,Nashik Ring Road Branch,Nashik,Maharashtra,Deepika Bhat,Valid
+BR030,Rajkot Station Road Branch,Rajkot,Gujarat,Ramesh Patel,Valid
+BR031,Vijayawada Main Branch,Vijayawada,Andhra Pradesh,Nandini Chopra,Valid
+BR032,Varanasi Fort Branch,Varanasi,Uttar Pradesh,Divya Gupta,Valid

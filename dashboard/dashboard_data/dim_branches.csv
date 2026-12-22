@@ -1,0 +1,34 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Mumbai Main Branch,Mumbai,Maharashtra,Varun Gupta
+BR002,Delhi Fort Branch,Delhi,Delhi,Vivaan Mittal
+BR003,Bengaluru MG Road Branch,Bengaluru,Karnataka,Amit Pillai
+BR004,Hyderabad Civil Lines Branch,Hyderabad,Telangana,Vikram Singh
+BR005,Chennai Tech Park Branch,Chennai,Tamil Nadu,Sandeep Rao
+BR006,Kolkata Central Avenue Branch,Kolkata,West Bengal,Kunal Mittal
+BR007,Pune Commercial Hub Branch,Pune,Maharashtra,Devika Naidu
+BR008,Ahmedabad Park Street Branch,Ahmedabad,Gujarat,Sai Gowda
+BR009,Jaipur Ring Road Branch,Jaipur,Rajasthan,Kavya Patel
+BR010,Surat Station Road Branch,Surat,Gujarat,Vivaan Iyer
+BR011,Lucknow Main Branch,Lucknow,Uttar Pradesh,Pranav Menon
+BR012,Kanpur Fort Branch,Kanpur,Uttar Pradesh,Meera Hegde
+BR013,Nagpur MG Road Branch,Nagpur,Maharashtra,Vivaan Chowdhury
+BR014,Indore Civil Lines Branch,Indore,Madhya Pradesh,Siddharth Saxena
+BR015,Bhopal Tech Park Branch,Bhopal,Madhya Pradesh,Manish Chauhan
+BR016,Visakhapatnam Central Avenue Branch,Visakhapatnam,Andhra Pradesh,Divya Agarwal
+BR017,Patna Commercial Hub Branch,Patna,Bihar,Vikram Shah
+BR018,Vadodara Park Street Branch,Vadodara,Gujarat,Swati Shetty
+BR019,Kochi Ring Road Branch,Kochi,Kerala,Ramesh Sharma
+BR020,Coimbatore Station Road Branch,Coimbatore,Tamil Nadu,Ashwin Mehta
+BR021,Chandigarh Main Branch,Chandigarh,Chandigarh,Tanvi Jain
+BR022,Guwahati Fort Branch,Guwahati,Assam,Unassigned
+BR023,Bhubaneswar MG Road Branch,Bhubaneswar,Odisha,Diya Shetty
+BR024,Thiruvananthapuram Civil Lines Branch,Thiruvananthapuram,Kerala,Ishaan Kulkarni
+BR025,Noida Tech Park Branch,Noida,Uttar Pradesh,Ashwin Bose
+BR026,Gurugram Central Avenue Branch,Gurugram,Haryana,Reyansh Iyer
+BR027,Mysuru Commercial Hub Branch,Mysuru,Karnataka,Pari Rao
+BR028,Madurai Park Street Branch,Madurai,Tamil Nadu,Aadhya Ghosh
+BR029,Nashik Ring Road Branch,Nashik,Maharashtra,Deepika Bhat
+BR030,Rajkot Station Road Branch,Rajkot,Gujarat,Ramesh Patel
+BR031,Vijayawada Main Branch,Vijayawada,Andhra Pradesh,Nandini Chopra
+BR032,Varanasi Fort Branch,Varanasi,Uttar Pradesh,Divya Gupta
+UNMATCHED,Unmatched / Legacy Branch,Unknown,Unknown,Unassigned
